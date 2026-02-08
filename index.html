@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="./src/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>TodoApp</title>
+  </head>
+  <body class="w-full h-screen bg-[#f1f3f5] flex flex-col justify-center items-center">
+    <div id="app" class="w-125 min-h-115 max-h-175 flex flex-col font-sans rounded-2xl bg-white shadow-box overflow-hidden" >
+      <header class="h-22.5 bg-primary py-4 px-6">
+        <i class="fas fa-check-circle text-light text-2xl"></i>
+        <span class="text-2xl font-bold text-amber-50">My Tasks</span>
+        <p class="text-[14px] font-normal text-light">Sunday, Feb 8</p>
+      </header>
+      <main>
+        <section class="w-full h-21.5 p-6 flex flex-row justify-between items-center bg-light">
+          <input type="text" placeholder="What do you need to do?" id="taskInput" class="w-100 h-10 rounded-md border border-border p-4 focus:border-primary focus:outline focus:outline-primary-light">
+          <button id="addBtn" class="w-10 h-10 rounded-md bg-primary text-light text-center font-bold text-2xl pb-1 hover:bg-primary-light">+</button>
+        </section>
+        <section class="w-full h-15 px-6 py-4 flex flex-row justify-start gap-3 font-normal text-[16px] text-gray  border-b border-b-border ">
+          <p class="hover:text-primary active:underline active:underline-offset-2 active:text-primary cursor-pointer ">All</p>
+          <p class="hover:text-primary active:underline active:underline-offset-2 active:text-primary cursor-pointer ">Active</p>
+          <p class="hover:text-primary active:underline active:underline-offset-2 active:text-primary cursor-pointer ">Completed</p>
+        </section>
+        <section class="w-full h-42.5 max-h-60 overflow-y-auto">
+          <!-- <div class="empty-state text-center mt-10">
+          <i class="fas fa-clipboard-list  text-gray text-5xl"></i>
+          <p class="text-[16px] text-gray ">No tasks here yet</p>
+        </div> -->
+          <ul id="todoList" class="px-4"></ul>
+        </section>
+      </main>
+      <footer class="w-full h-12 px-6 bg-light flex flex-row justify-between items-center font-normal text-[14px] text-gray">
+        <span id="itemCounter">0 items left</span>
+        <span  id="clearBtn" class="hover:text-danger">Clear Completed</span>
+      </footer>
+
+
+
+
+
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

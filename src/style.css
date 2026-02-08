@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme{
+  --shadow-box: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+@theme {
+    --color-primary: #7749f8;
+    --color-primary-light: #9775fa;
+    --color-dark: #212529;
+    --color-light :#f8f9fa;
+    --color-gray: #868e96;
+    --color-danger: #fa5252;
+    --color-success: #40c057;
+    --color-border: #e9ecef;
+  }
