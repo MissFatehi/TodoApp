@@ -21,15 +21,15 @@
           <button id="addBtn" class="w-10 h-10 rounded-md bg-primary text-light text-center font-bold text-2xl pb-1 hover:bg-primary-light">+</button>
         </section>
         <section class="w-full h-15 px-6 py-4 flex flex-row justify-start gap-3 font-normal text-[16px] text-gray  border-b border-b-border ">
-          <p class="hover:text-primary active:underline active:underline-offset-2 active:text-primary cursor-pointer ">All</p>
-          <p class="hover:text-primary active:underline active:underline-offset-2 active:text-primary cursor-pointer ">Active</p>
-          <p class="hover:text-primary active:underline active:underline-offset-2 active:text-primary cursor-pointer ">Completed</p>
+          <p id="all" class="hover:text-primary   cursor-pointer active ">All</p>
+          <p id="active" class="hover:text-primary   cursor-pointer ">Active</p>
+          <p id="completed" class="hover:text-primary   cursor-pointer ">Completed</p>
         </section>
         <section class="w-full h-42.5 max-h-60 overflow-y-auto">
-          <!-- <div class="empty-state text-center mt-10">
+          <div id="noTaskImg" class="empty-state text-center mt-10">
           <i class="fas fa-clipboard-list  text-gray text-5xl"></i>
           <p class="text-[16px] text-gray ">No tasks here yet</p>
-        </div> -->
+        </div>
           <ul id="todoList" class="px-4"></ul>
         </section>
       </main>

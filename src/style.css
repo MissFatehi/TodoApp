@@ -14,3 +14,14 @@
     --color-success: #40c057;
     --color-border: #e9ecef;
   }
+
+  .hidden{
+    opacity: 0;
+  }
+
+
+  .active{
+    color: #7749f8 ;
+    text-decoration: underline;
+    text-decoration-color:#7749f8 ;
+  }
